@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060b14"/>
+      <stop offset="100%" stop-color="#0e1e36"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg4)"/>
+  <rect x="52" y="48" width="1096" height="654" rx="24" fill="#0b1323" stroke="#7dd3fc" stroke-opacity="0.22"/>
+  <!-- Sidebar -->
+  <rect x="52" y="48" width="248" height="654" rx="24" fill="#0d182b"/>
+  <text x="90" y="106" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800">LARAVEL PORTAL</text>
+  <rect x="80" y="144" width="192" height="44" rx="12" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <text x="104" y="171" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Overview Project</text>
+  <text x="104" y="224" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Bukti &amp; Lampiran</text>
+  <text x="104" y="266" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Approval Log</text>
+  <text x="104" y="308" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Export Laporan</text>
+
+  <!-- Main Content -->
+  <text x="342" y="108" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Monitoring Progres &amp; Arsip Bukti</text>
+  <rect x="342" y="142" width="240" height="130" rx="16" fill="#101e36" stroke="#7dd3fc" stroke-opacity="0.22"/>
+  <text x="368" y="182" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">TOTAL DELIVERABLE</text>
+  <text x="368" y="232" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">148</text>
+
+  <rect x="606" y="142" width="240" height="130" rx="16" fill="#101e36" stroke="#7dd3fc" stroke-opacity="0.22"/>
+  <text x="632" y="182" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">VERIFIED DOCS</text>
+  <text x="632" y="232" fill="#a5f3fc" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">99.2%</text>
+
+  <rect x="870" y="142" width="236" height="130" rx="16" fill="#101e36" stroke="#7dd3fc" stroke-opacity="0.22"/>
+  <text x="896" y="182" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">UPTIME API</text>
+  <text x="896" y="232" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">99.9%</text>
+
+  <rect x="342" y="302" width="764" height="354" rx="18" fill="#0f1c32" stroke="#7dd3fc" stroke-opacity="0.18"/>
+  <text x="374" y="348" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Riwayat Verifikasi Bukti Project</text>
+  <rect x="374" y="378" width="700" height="58" rx="12" fill="#132440"/>
+  <text x="398" y="413" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Modul Upload Multi-Foto &amp; Kompresi Otomatis</text>
+  <text x="964" y="413" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">APPROVED</text>
+
+  <rect x="374" y="452" width="700" height="58" rx="12" fill="#132440"/>
+  <text x="398" y="487" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Role-Based Access &amp; Audit Activity Trail</text>
+  <text x="964" y="487" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">APPROVED</text>
+
+  <rect x="374" y="526" width="700" height="58" rx="12" fill="#132440"/>
+  <text x="398" y="561" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Responsive Blade Views &amp; Export Pipeline</text>
+  <text x="964" y="561" fill="#a5f3fc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">DEPLOYED</text>
+</svg>

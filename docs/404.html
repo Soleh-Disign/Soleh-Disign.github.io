@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="">
+    <title>Muhamad Soleh — Portofolio & Bukti Project</title>
+    <meta name="description" content="Scrum Master • Digital Product &amp; Design Specialist — Memimpin kolaborasi tim lintas fungsi dengan pendekatan Agile &amp; Scrum yang terstruktur, merancang pengalaman digital yang intuitif, serta memastikan s...">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/portfolio.css">
+</head>
+<body>
+    <div class="bg-ambient" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <!-- Navbar -->
+    <header class="navbar-wrap">
+        <div class="container">
+            <nav class="navbar" aria-label="Navigasi utama">
+                <a href="#top" class="brand">
+                    <span class="brand-mark">M</span>
+                    <span>Muhamad Soleh<span style="color: var(--ice-300)">.</span></span>
+                </a>
+
+                <div class="nav-links">
+                    <a href="#top" class="nav-link">Ringkasan</a>
+                    <a href="#projects" class="nav-link">Bukti Project</a>
+                    <a href="#contact" class="nav-link">Kontak</a>
+                </div>
+
+                <div class="nav-actions">
+                                        <button type="button" class="btn btn-primary btn-sm desktop-only" data-open-upload>+ Input Project</button>
+                    <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Buka menu navigasi">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="3" y1="6" x2="21" y2="6"/>
+                            <line x1="3" y1="12" x2="21" y2="12"/>
+                            <line x1="3" y1="18" x2="21" y2="18"/>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+
+            <div class="mobile-drawer" id="mobile-drawer">
+                <a href="#top" class="nav-link">Ringkasan</a>
+                <a href="#projects" class="nav-link">Bukti Project</a>
+                <a href="#contact" class="nav-link">Kontak</a>
+                                <button type="button" class="btn btn-primary btn-sm" data-open-upload>+ Input Foto Bukti Project</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="reveal is-visible">
+                    <div class="status-pill">
+                        <span class="status-dot"></span>
+                        <span>Tersedia untuk Magang</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Halo, saya <span class="text-ice-gradient">Muhamad Soleh</span>
+                    </h1>
+                    <p class="hero-subtitle">Scrum Master • Digital Product &amp; Design Specialist</p>
+                    <p class="hero-bio">Memimpin kolaborasi tim lintas fungsi dengan pendekatan Agile &amp; Scrum yang terstruktur, merancang pengalaman digital yang intuitif, serta memastikan setiap sprint menghasilkan produk yang berdampak nyata.</p>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">Lihat Bukti Project</a>
+                        <button type="button" class="btn btn-glass" data-open-upload>+ Input Foto Bukti</button>
+                                                    <a href="https://github.com/Soleh-Disign" target="_blank" rel="noopener noreferrer" class="btn btn-glass">GitHub</a>
+                                            </div>
+
+                                            <div class="skill-strip" aria-label="Keahlian utama">
+                                                            <span class="skill-chip">Scrum &amp; Agile Delivery</span>
+                                                            <span class="skill-chip">Sprint Planning &amp; Retro</span>
+                                                            <span class="skill-chip">Product Roadmap</span>
+                                                            <span class="skill-chip">UI/UX Design</span>
+                                                            <span class="skill-chip">Laravel Web App</span>
+                                                            <span class="skill-chip">Stakeholder Alignment</span>
+                                                            <span class="skill-chip">Figma &amp; Prototyping</span>
+                                                            <span class="skill-chip">Jira / Linear</span>
+                                                    </div>
+                                    </div>
+
+                <aside class="hero-panel reveal is-visible" aria-label="Ringkasan statistik portofolio">
+                    <div class="panel-header">
+                        <span class="panel-kicker">Portfolio Snapshot</span>
+                        <span class="role-badge">Indonesia</span>
+                    </div>
+
+                    <div class="stat-grid">
+                        <div class="stat-box">
+                            <div class="stat-number" id="stat-projects">2</div>
+                            <div class="stat-label">Project Terdokumentasi</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number" id="stat-photos">7</div>
+                            <div class="stat-label">Foto Bukti Terunggah</div>
+                        </div>
+                    </div>
+
+                    <div class="highlight-list">
+                        <div class="highlight-item">
+                            <span>Variasi Peran / Bagian</span>
+                            <strong><span id="stat-roles">1</span> Role Aktif</strong>
+                        </div>
+                                                    <div class="highlight-item">
+                                <span>Fokus Utama</span>
+                                <strong>Agile &amp; Product</strong>
+                            </div>
+                                                    <div class="highlight-item">
+                                <span>Kolaborasi Tim</span>
+                                <strong>Cross-Functional</strong>
+                            </div>
+                                                    <div class="highlight-item">
+                                <span>Delivery Rhythm</span>
+                                <strong>2-Week Sprints</strong>
+                            </div>
+                                            </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Projects & Proof Input Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <div>
+                        <span class="section-kicker">Interactive Showcase</span>
+                        <h2 class="section-title">Galeri &amp; Bukti Project</h2>
+                        <p class="section-desc">
+                            Klik card project untuk membuka preview interaktif berisi galeri foto bukti, periode pengerjaan, peran saya (seperti Scrum Master), serta penjelasan singkatnya.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="toolbar reveal">
+                    <div class="filter-pills" id="filter-pills" role="tablist" aria-label="Filter berdasarkan peran"></div>
+                    <div class="search-box">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                        </svg>
+                        <input type="search" id="project-search" class="search-input" placeholder="Cari judul, peran, atau periode...">
+                    </div>
+                </div>
+
+                <div class="project-grid" id="project-grid"></div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-banner reveal">
+                    <div>
+                        <span class="section-kicker">Kolaborasi &amp; Publikasi</span>
+                        <h2 class="section-title" style="font-size: clamp(1.35rem, 2.4vw, 1.85rem);">Tertarik berkolaborasi atau melihat detail project lainnya?</h2>
+                        <p class="section-desc">
+                            Portofolio berbasis Laravel ini siap dijalankan lokal untuk input foto bukti baru dan dipublikasikan ke domain utama GitHub Pages Anda.
+                        </p>
+                    </div>
+                    <div class="contact-links">
+                                                    <a href="mailto:soleh.disign@gmail.com" class="btn btn-primary">Email Saya</a>
+                                                                            <a href="https://github.com/Soleh-Disign" target="_blank" rel="noopener noreferrer" class="btn btn-glass">GitHub Profile</a>
+                                                                            <a href="https://www.linkedin.com/in/muhamad-soleh-it/" target="_blank" rel="noopener noreferrer" class="btn btn-glass">LinkedIn</a>
+                                            </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container site-footer">
+        <span>&copy; 2026 Muhamad Soleh — Laravel Dark &amp; Ice-Blue Portfolio.</span>
+        <span>Target Domain: https://soleh-disign.github.io</span>
+    </footer>
+
+    <!-- Interactive Card Preview Modal -->
+    <div class="modal-backdrop" id="preview-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="preview-title">
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" data-close-modal aria-label="Tutup preview">&times;</button>
+            <div class="preview-layout">
+                <div class="gallery-stage">
+                    <div class="gallery-main">
+                        <img id="preview-main-img" src="" alt="Preview foto bukti project">
+                        <button type="button" class="gallery-nav prev" id="preview-prev" aria-label="Foto sebelumnya">&#10094;</button>
+                        <button type="button" class="gallery-nav next" id="preview-next" aria-label="Foto berikutnya">&#10095;</button>
+                        <span class="gallery-counter" id="preview-counter">1 / 1</span>
+                    </div>
+                    <div class="gallery-caption" id="preview-caption"></div>
+                    <div class="thumb-strip" id="preview-thumbs"></div>
+                </div>
+
+                <div class="preview-info">
+                    <div>
+                        <span class="section-kicker" style="margin-bottom: 0.45rem;">Project Preview</span>
+                        <h3 class="preview-title" id="preview-title"></h3>
+                    </div>
+
+                    <div class="meta-highlight-box">
+                        <div class="meta-card">
+                            <span class="meta-card-label">Saya Bagian / Peran</span>
+                            <span class="meta-card-value" id="preview-role"></span>
+                        </div>
+                        <div class="meta-card">
+                            <span class="meta-card-label">Periode Project</span>
+                            <span class="meta-card-value" id="preview-period"></span>
+                        </div>
+                    </div>
+
+                    <div class="meta-card" id="preview-context-wrap" style="display: none;">
+                        <span class="meta-card-label">Klien / Konteks Tim</span>
+                        <span class="meta-card-value" id="preview-context" style="color: var(--text-primary); font-weight: 600;"></span>
+                    </div>
+
+                    <div class="preview-summary-box">
+                        <h4>Penjelasan Singkat</h4>
+                        <p id="preview-summary"></p>
+                    </div>
+
+                    <div class="skill-strip" id="preview-tools"></div>
+
+                    <div class="preview-actions">
+                        <button type="button" class="btn btn-glass btn-sm" id="preview-edit-btn">Edit Project / Tambah Foto</button>
+                        <button type="button" class="btn btn-danger btn-sm" id="preview-delete-btn">Hapus Project</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Input / Edit Project Proof Modal -->
+    <div class="modal-backdrop" id="project-form-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="project-form-heading">
+        <div class="modal-dialog modal-compact">
+            <button type="button" class="modal-close" data-close-modal aria-label="Tutup form">&times;</button>
+            <div class="modal-form-wrap">
+                <h3 class="modal-form-title" id="project-form-heading">Input Foto Bukti &amp; Detail Project</h3>
+                <p class="modal-form-subtitle">Unggah satu atau beberapa foto bukti pengerjaan project lalu lengkapi peran dan periodenya.</p>
+
+                                    <div class="mode-banner">
+                        Anda sedang membuka versi statis GitHub Pages. Penambahan di sini tersimpan sebagai preview di browser Anda. Untuk menyimpan permanen ke repository GitHub, jalankan Laravel secara lokal (<code>php artisan serve</code>), input foto, lalu jalankan <code>php artisan portfolio:export</code> dan push ke GitHub.
+                    </div>
+                
+                <form id="project-form">
+                    <div class="form-grid">
+                        <div class="form-field full">
+                            <label class="form-label">Foto Bukti Project (Bisa pilih banyak sekaligus)</label>
+                            <div class="dropzone" id="modal-dropzone">
+                                <strong style="color: var(--ice-200);">Klik untuk pilih gambar atau drag &amp; drop ke sini</strong>
+                                <p>Mendukung JPG, PNG, WebP, GIF (maks. 5 MB per foto)</p>
+                            </div>
+                            <input type="file" id="photo-file-input" accept="image/*" multiple hidden>
+
+                            <div id="existing-photos-wrap" style="display: none; margin-top: 0.75rem;">
+                                <span class="form-label" style="font-size: 0.78rem; color: var(--text-secondary);">Foto yang sudah tersimpan (klik &times; untuk menghapus):</span>
+                                <div class="selected-photos-grid" id="existing-photos-grid"></div>
+                            </div>
+
+                            <div class="selected-photos-grid" id="selected-photos-grid"></div>
+                        </div>
+
+                        <div class="form-field full">
+                            <label class="form-label" for="input-title">Judul Project</label>
+                            <input type="text" id="input-title" class="form-input" placeholder="Contoh: Transformasi Agile &amp; Dashboard Operasional" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label class="form-label" for="input-period">Periode Project</label>
+                            <input type="text" id="input-period" class="form-input" placeholder="Contoh: Jan 2026 – Apr 2026" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label class="form-label" for="input-context">Klien / Konteks (Opsional)</label>
+                            <input type="text" id="input-context" class="form-input" placeholder="Contoh: PT Digital Nusantara / Internal">
+                        </div>
+
+                        <div class="form-field full">
+                            <label class="form-label" for="input-role">Saya Bagian Apa (Peran di Project)</label>
+                            <input type="text" id="input-role" class="form-input" placeholder="Contoh: Scrum Master" required>
+                            <div class="role-presets">
+                                <button type="button" class="preset-chip" data-role-preset="Scrum Master">Scrum Master</button>
+                                <button type="button" class="preset-chip" data-role-preset="Product Owner">Product Owner</button>
+                                <button type="button" class="preset-chip" data-role-preset="Project Manager">Project Manager</button>
+                                <button type="button" class="preset-chip" data-role-preset="UI/UX Designer">UI/UX Designer</button>
+                                <button type="button" class="preset-chip" data-role-preset="Fullstack Developer">Fullstack Developer</button>
+                            </div>
+                        </div>
+
+                        <div class="form-field full">
+                            <label class="form-label" for="input-summary">Penjelasan Singkat Project &amp; Kontribusi</label>
+                            <textarea id="input-summary" class="form-textarea" rows="4" placeholder="Jelaskan tujuan project, tantangan yang diselesaikan, dan peran nyata Anda di dalamnya..." required></textarea>
+                        </div>
+
+                        <div class="form-field full">
+                            <label class="form-label" for="input-tools">Tools / Metode / Teknologi (pisahkan dengan koma)</label>
+                            <input type="text" id="input-tools" class="form-input" placeholder="Contoh: Scrum, Jira, Figma, Laravel">
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-glass" data-close-modal>Batal</button>
+                        <button type="submit" class="btn btn-primary" id="project-submit-btn">Simpan Project ke Portofolio</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script id="portfolio-bootstrap-data" type="application/json">{"staticMode":true,"projects":[{"id":1,"title":"Sistem Informasi PT. Sinergi Prima Servisindo","slug":"enterprise-sprint-delivery-hub","period":"23 September – Sekarang","role":"Scrum Master","summary":"Memfasilitasi 4 sprint penuh untuk tim beranggotakan 5 engineer & designer.  Menyusun ritme Sprint Planning, Daily Scrum, dan Retrospective hingga rilis tepat waktu.\r\n\r\nProject Profil Perusahaan dan Sistem Informasi Kepegawaian PT. Sinergi Prima Servisindo","client_or_context":"PT. Sinergi Prima Servisindo","tools":["Scrum","Jira","Laravel","Figma"],"is_featured":true,"photos":[{"id":6,"image_path":"uploads/projects/enterprise-sprint-delivery-hub/20261210221449-02-ivblfu.png","url":"./uploads/projects/enterprise-sprint-delivery-hub/20261210221449-02-ivblfu.png","caption":null},{"id":7,"image_path":"uploads/projects/enterprise-sprint-delivery-hub/20261210221449-03-wjpk2n.png","url":"./uploads/projects/enterprise-sprint-delivery-hub/20261210221449-03-wjpk2n.png","caption":null},{"id":8,"image_path":"uploads/projects/enterprise-sprint-delivery-hub/20261210221449-04-mkrwsa.png","url":"./uploads/projects/enterprise-sprint-delivery-hub/20261210221449-04-mkrwsa.png","caption":null},{"id":9,"image_path":"uploads/projects/enterprise-sprint-delivery-hub/20261210221449-05-amh32t.png","url":"./uploads/projects/enterprise-sprint-delivery-hub/20261210221449-05-amh32t.png","caption":null},{"id":10,"image_path":"uploads/projects/enterprise-sprint-delivery-hub/20261210221449-06-fwiczb.png","url":"./uploads/projects/enterprise-sprint-delivery-hub/20261210221449-06-fwiczb.png","caption":null}]},{"id":2,"title":"Sistem Booking Bos Muda Barbershop","slug":"icecore-design-system-dashboard","period":"09 Sep 2026 – Sekarang","role":"Scrum Master","summary":"Sistem Booking dimana client bisa menggunakan website untuk booking waktu pangkas atau kapster","client_or_context":"Bos Muda Barbershop","tools":["Figma","Design System","Prototyping","Usability Test"],"is_featured":true,"photos":[{"id":3,"image_path":"uploads/samples/design-system-ui.svg","url":"./uploads/samples/design-system-ui.svg","caption":"Komponen Kartu Analitik & Token Warna Ice Blue"},{"id":4,"image_path":"uploads/samples/scrum-sprint-board.svg","url":"./uploads/samples/scrum-sprint-board.svg","caption":"Design Handoff & QA Checklist bersama Tim Dev"}]}]}</script>
+    <script src="./assets/js/portfolio.js"></script>
+</body>
+</html>

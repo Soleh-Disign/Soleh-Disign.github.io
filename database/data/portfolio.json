@@ -1,0 +1,111 @@
+{
+    "exported_at": "2026-12-10T22:28:28+00:00",
+    "profile": {
+        "name": "Muhamad Soleh",
+        "headline": "Scrum Master • Digital Product & Design Specialist",
+        "bio": "Memimpin kolaborasi tim lintas fungsi dengan pendekatan Agile & Scrum yang terstruktur, merancang pengalaman digital yang intuitif, serta memastikan setiap sprint menghasilkan produk yang berdampak nyata.",
+        "location": "Indonesia",
+        "availability": "Tersedia untuk Magang",
+        "email": "soleh.disign@gmail.com",
+        "github_url": "https://github.com/Soleh-Disign",
+        "linkedin_url": "https://www.linkedin.com/in/muhamad-soleh-it/",
+        "website_url": "https://soleh-disign.github.io",
+        "skills": [
+            "Scrum & Agile Delivery",
+            "Sprint Planning & Retro",
+            "Product Roadmap",
+            "UI/UX Design",
+            "Laravel Web App",
+            "Stakeholder Alignment",
+            "Figma & Prototyping",
+            "Jira / Linear"
+        ],
+        "highlights": [
+            {
+                "label": "Fokus Utama",
+                "value": "Agile & Product"
+            },
+            {
+                "label": "Kolaborasi Tim",
+                "value": "Cross-Functional"
+            },
+            {
+                "label": "Delivery Rhythm",
+                "value": "2-Week Sprints"
+            }
+        ]
+    },
+    "projects": [
+        {
+            "title": "Sistem Informasi PT. Sinergi Prima Servisindo",
+            "slug": "enterprise-sprint-delivery-hub",
+            "period": "23 September – Sekarang",
+            "role": "Scrum Master",
+            "summary": "Memfasilitasi 4 sprint penuh untuk tim beranggotakan 5 engineer & designer.  Menyusun ritme Sprint Planning, Daily Scrum, dan Retrospective hingga rilis tepat waktu.\r\n\r\nProject Profil Perusahaan dan Sistem Informasi Kepegawaian PT. Sinergi Prima Servisindo",
+            "client_or_context": "PT. Sinergi Prima Servisindo",
+            "tools": [
+                "Scrum",
+                "Jira",
+                "Laravel",
+                "Figma"
+            ],
+            "is_featured": true,
+            "sort_order": 1,
+            "photos": [
+                {
+                    "image_path": "uploads/projects/enterprise-sprint-delivery-hub/20261210221449-02-ivblfu.png",
+                    "caption": null,
+                    "sort_order": 1
+                },
+                {
+                    "image_path": "uploads/projects/enterprise-sprint-delivery-hub/20261210221449-03-wjpk2n.png",
+                    "caption": null,
+                    "sort_order": 2
+                },
+                {
+                    "image_path": "uploads/projects/enterprise-sprint-delivery-hub/20261210221449-04-mkrwsa.png",
+                    "caption": null,
+                    "sort_order": 3
+                },
+                {
+                    "image_path": "uploads/projects/enterprise-sprint-delivery-hub/20261210221449-05-amh32t.png",
+                    "caption": null,
+                    "sort_order": 4
+                },
+                {
+                    "image_path": "uploads/projects/enterprise-sprint-delivery-hub/20261210221449-06-fwiczb.png",
+                    "caption": null,
+                    "sort_order": 5
+                }
+            ]
+        },
+        {
+            "title": "Sistem Booking Bos Muda Barbershop",
+            "slug": "icecore-design-system-dashboard",
+            "period": "09 Sep 2026 – Sekarang",
+            "role": "Scrum Master",
+            "summary": "Sistem Booking dimana client bisa menggunakan website untuk booking waktu pangkas atau kapster",
+            "client_or_context": "Bos Muda Barbershop",
+            "tools": [
+                "Figma",
+                "Design System",
+                "Prototyping",
+                "Usability Test"
+            ],
+            "is_featured": true,
+            "sort_order": 2,
+            "photos": [
+                {
+                    "image_path": "uploads/samples/design-system-ui.svg",
+                    "caption": "Komponen Kartu Analitik & Token Warna Ice Blue",
+                    "sort_order": 0
+                },
+                {
+                    "image_path": "uploads/samples/scrum-sprint-board.svg",
+                    "caption": "Design Handoff & QA Checklist bersama Tim Dev",
+                    "sort_order": 1
+                }
+            ]
+        }
+    ]
+}

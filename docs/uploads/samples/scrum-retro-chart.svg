@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060b14"/>
+      <stop offset="100%" stop-color="#0d1b30"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg2)"/>
+  <rect x="48" y="44" width="1104" height="662" rx="24" fill="#0b1424" stroke="#7dd3fc" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="90" y="102" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">SPRINT BURNDOWN &amp; RETROSPECTIVE</text>
+  <text x="90" y="132" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="15">Bukti Dokumentasi Evaluasi Sprint • Role: Scrum Master</text>
+
+  <!-- Chart area -->
+  <rect x="88" y="166" width="660" height="492" rx="18" fill="#0f1b30" stroke="#7dd3fc" stroke-opacity="0.16"/>
+  <line x1="136" y1="220" x2="136" y2="590" stroke="#334155" stroke-width="2"/>
+  <line x1="136" y1="590" x2="704" y2="590" stroke="#334155" stroke-width="2"/>
+  <line x1="136" y1="312" x2="704" y2="312" stroke="#1e293b" stroke-dasharray="6 6"/>
+  <line x1="136" y1="404" x2="704" y2="404" stroke="#1e293b" stroke-dasharray="6 6"/>
+  <line x1="136" y1="496" x2="704" y2="496" stroke="#1e293b" stroke-dasharray="6 6"/>
+  <!-- Ideal line -->
+  <line x1="136" y1="230" x2="700" y2="590" stroke="#64748b" stroke-width="2.5" stroke-dasharray="8 8"/>
+  <!-- Actual ice-blue line -->
+  <polyline fill="none" stroke="url(#lineGrad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"
+    points="136,230 210,255 290,295 370,360 450,395 530,470 615,535 700,586"/>
+  <circle cx="290" cy="295" r="7" fill="#a5f3fc"/>
+  <circle cx="450" cy="395" r="7" fill="#38bdf8"/>
+  <circle cx="615" cy="535" r="7" fill="#7dd3fc"/>
+  <circle cx="700" cy="586" r="8" fill="#38bdf8"/>
+  <text x="148" y="210" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Ideal vs Actual Remaining Story Points</text>
+
+  <!-- Retro Notes -->
+  <rect x="776" y="166" width="334" height="150" rx="16" fill="#11223b" stroke="#38bdf8" stroke-opacity="0.32"/>
+  <text x="802" y="204" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">WHAT WENT WELL</text>
+  <text x="802" y="236" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="14">• Daily standup tepat 12 menit</text>
+  <text x="802" y="264" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="14">• Automated QA mempercepat PR review</text>
+  <text x="802" y="292" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="14">• Delivery rilis 100% on-schedule</text>
+
+  <rect x="776" y="336" width="334" height="150" rx="16" fill="#11223b" stroke="#7dd3fc" stroke-opacity="0.22"/>
+  <text x="802" y="374" fill="#a5f3fc" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">IMPROVEMENTS</text>
+  <text x="802" y="406" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="14">• Refinement H-3 sebelum Sprint Planning</text>
+  <text x="802" y="434" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="14">• Definisi DoD lebih detail untuk API</text>
+
+  <rect x="776" y="506" width="334" height="152" rx="16" fill="#0f2842" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="802" y="546" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">ACTION ITEMS OWNER</text>
+  <text x="802" y="582" fill="#bae6fd" font-family="Segoe UI, Arial, sans-serif" font-size="14">1. Template Acceptance Criteria baru</text>
+  <text x="802" y="610" fill="#bae6fd" font-family="Segoe UI, Arial, sans-serif" font-size="14">2. Weekly Tech-Debt Buffer 15%</text>
+  <text x="802" y="638" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="13">Tracked &amp; verified in Sprint #5</text>
+</svg>
